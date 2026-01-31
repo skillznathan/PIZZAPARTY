@@ -45,3 +45,18 @@ int main() {
 
 }
 
+
+
+/*
+@skillznathan ➜ /workspaces/PIZZAPARTY (main) $ g++ pizzaslices.cpp -o pizza
+@skillznathan ➜ /workspaces/PIZZAPARTY (main) $ ./pizza
+How many people are attending the party? 10
+How many slices are in a pizza? 8
+How many slices will each person eat? 3
+
+You will need to order 4 pizzas.
+There will be 2 leftover slices.
+
+--- Challenge Output ---
+People will eat 3 full pizzas and 6 additional slices from the last pizza.
+*/
